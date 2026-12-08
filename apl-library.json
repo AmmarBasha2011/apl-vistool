@@ -1,0 +1,20 @@
+{
+  "name": "vistool",
+  "package": "vistool",
+  "version": "1.0.0",
+  "title": "مكتبة vistool للغة APL",
+  "description": "مكتبة vistool للغة APL. كلمات عربية للغة APL تلف حزمة vistool.",
+  "entry": "vistool_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vistool"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vistool"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vistool"
+}
